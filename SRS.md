@@ -18,53 +18,53 @@ _**•	Tasfia Nausheen - 1711488042**_
 
 Project Proposal	4
 1. Introduction! 	5
-1.1.	Purpose!	5
-1.2. Scope! 	5
-1.4. References! 	5
-1.5. Overview! 	5
-2.Stakeholders	6
+1.1.Purpose!     	5
+1.2. Scope! 	        5
+1.4. References!  	5
+1.5. Overview!   	5
+2.Stakeholders  	6
 3.Requirements Elicitation Technique	6
-4.Overall Description! 	7
+4.Overall Description!  	7
 4.1. Product Perspective! 	7
 4.2. Product Functions! 	7
 4.2.1. Account Registration! 	7
-4.2.2. Account Login! 	7
-4.2.3. Forgot password	7
-4.2.4. Accident! 	8
-4.2.5. Driver! 	8
-4.2.6. Vehicle! 	8
-4.2.7. Location! 	8
-4.2.8. Notification!	8
+4.2.2. Account Login!    	7
+4.2.3. Forgot password  	7
+4.2.4. Accident! 	        8
+4.2.5. Driver!          	8
+4.2.6. Vehicle! 	        8
+4.2.7. Location! 	        8
+4.2.8. Notification!    	8
 4.3. User Characteristics! 	8
-4.4. Constraints! 	8
+4.4. Constraints! 	        8
 4.5. Assumptions and Dependencies! 	8
 4.6. Apportioning of Requirements! 	9
-4.7. Context Diagram	9
-5. Specific Requirements! 	9
+4.7. Context Diagram            	9
+5. Specific Requirements! 	        9
 5.1. External Interface Requirements! 	9
-5.1.1. User Interfaces	9
-5.1.2. Hardware Interfaces 	10
-5.1.3. Software Interfaces 	10
-5.1.4. Communication Interfaces 	10
-5.2. Functional Requirements! 	10
+5.1.1. User Interfaces           	9
+5.1.2. Hardware Interfaces 	       10
+5.1.3. Software Interfaces 	       10
+5.1.4. Communication Interfaces        10
+5.2. Functional Requirements!          10
 5.2.1. Stimulus: Click "Register" Button: Account Registration! 	10
-5.2.2. Stimulus: Click "Login” Button: Account Login	10
-5.2.3. Stimulus: Click "accident” Button: accident	11
-5.2.4. Stimulus: Click "Location" Button: location	11
-5.2.5. Stimulus: Click "Driver” Button: Driver	11
-5.2.6. Stimulus: Click "vehicle” Button: Vehicle	12
-5.2.5. Stimulus: Click "Notification” Button: Notification	12
-5.2.6. Stimulus: Click "Logout" Button: Account Logout	12
-5.3. Non-Functional Requirements 	12
-5.3.1. Performance Requirements 	12
-5.3.2. Reliability! 	12
-5.3.3. Availability! 	12
-5.3.4. Security! 	12
-5.3.5. Maintainability! 	13
-5.3.6.  Portability! 	12
-5.4. Logical Structure of Data	13
-5.4.1. Types of Information used	13
-5.5. Design Constrains 	13
+5.2.2. Stimulus: Click "Login” Button: Account Login	                10
+5.2.3. Stimulus: Click "accident” Button: accident	                11
+5.2.4. Stimulus: Click "Location" Button: location	                11
+5.2.5. Stimulus: Click "Driver” Button: Driver	                        11
+5.2.6. Stimulus: Click "vehicle” Button: Vehicle	                12
+5.2.5. Stimulus: Click "Notification” Button: Notification	        12
+5.2.6. Stimulus: Click "Logout" Button: Account Logout	                12
+5.3. Non-Functional Requirements 	                                12
+5.3.1. Performance Requirements 	                                12
+5.3.2. Reliability!                                                 	12
+5.3.3. Availability! 	                                                12
+5.3.4. Security!                                                  	12
+5.3.5. Maintainability!                                          	13
+5.3.6.  Portability!                                              	12
+5.4. Logical Structure of Data                                         	13
+5.4.1. Types of Information used                                     	13
+5.5. Design Constrains                                                 	13
 
 
 # Software Requirements Specifications (SRS)
@@ -100,7 +100,7 @@ Project Proposal	4
 ●	Research: 
             Police can research what is the main reason for an accident on a particular road.
 ●	View record:
-            Users can view previous years accident records.
+            Users can view previous years of accident records.
 ●	Notification:  
             Admin able to know who inserts data and views the data.
 
@@ -351,7 +351,7 @@ name, and password)
 name).
       Accident	 
       User information (vehicle number, passenger number, Collided vehicle number, passenger number, Input of accident #, accidental vehicle #, wounded number of the driver, wounded number of passenger, date of the accident, reporting time and date, type of accident, Weather on accident day, Traffic control system, and Type of road).
-Driver	User information (driver id, driver name, driver license, expired date of driver license, the gender of the driver ,  driver age, condition of driver ).
+Driver	User information (driver id, driver name, driver license, expired date of driver license, the gender of the driver,  driver age, condition of driver ).
       Location	
       User information( location name, Thana name, distance from Thana)
       Vehicle	accident id, vehicle id, owner name and address,  vehicle type (bus, truck, car, etc), and vehicle speed. 
